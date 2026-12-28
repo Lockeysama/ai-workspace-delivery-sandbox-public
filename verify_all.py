@@ -7,7 +7,7 @@ import sys
 
 def main() -> int:
     cmds = (
-        [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v"],
+        [sys.executable, "-B", "-m", "unittest", "discover", "-s", "tests", "-v"],
         ["go", "test", "-v", "./gocalc/..."],
         ["node", "--test", "jscalc/util.test.mjs"],
     )
